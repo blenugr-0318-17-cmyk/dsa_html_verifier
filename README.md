@@ -17,7 +17,7 @@ All files must be kept in the same folder.
 
 ## Requirements
 
-Python 3.6 or later. No external libraries are needed.
+Python 3.7 or later. No external libraries are needed.
 
 ## Usage
 
